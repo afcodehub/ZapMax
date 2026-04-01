@@ -9,7 +9,7 @@ Ao adquirir o ZapMax, você recebe acesso ao **código-fonte completo**, permiti
 ---
 
 ## 💰 Oferta de Lançamento
-*   💵 **R$ 297,90** no PIX
+*   💵 **R$ 237,60** no PIX
 *   📦 **Código-fonte completo** + Videoaulas inclusas
 *   🌐 **Site de compra:** [afcode.com.br](https://afcode.com.br/)
 
